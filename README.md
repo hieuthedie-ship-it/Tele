@@ -1,4 +1,3 @@
-
 -- SCRIPT TELEPORT CLICK CHO DELTA MOBILE (RUN ONCE)
 local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
